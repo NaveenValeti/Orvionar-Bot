@@ -1,0 +1,17 @@
+Our Courses:
+- MERN Stack: Full-stack web apps using MongoDB, Express, React, Node.js.
+- Data Science & Analytics: Data collection, analysis, visualization, and decision support.
+- Gen-AI & Prompt Engineering: Building generative AI systems and mastering prompt design.
+- Full Stack Web Development: Frontend and backend with HTML, CSS, JavaScript, and modern frameworks.
+- .NET Full Stack: Backend using .NET with Angular or React frontend.
+- Artificial Intelligence: Core AI concepts, machine learning, NLP, and applications.
+- Machine Learning: Supervised and unsupervised algorithms, model evaluation, and deployment.
+- Azure Cloud Computing: Cloud infrastructure design, DevOps, networking, and security.
+- Cyber Security: Ethical hacking, cryptography, and incident response.
+- QA Testing and Automation: Selenium, TestNG, Postman, and JMeter.
+- Power BI for Data Visualization: Data modeling, dashboards, and analytics.
+- Data Structures & Algorithms: Coding fundamentals, sorting, searching, and problem-solving.
+- Android Development: Mobile apps using Android Studio and modern APIs.
+- UI/UX Graphic Design: Design thinking, wireframing, prototyping, and usability.
+- Python Programming: Core programming, OOP, and libraries.
+- Java Programming: Fundamentals to advanced concepts for scalable applications.
